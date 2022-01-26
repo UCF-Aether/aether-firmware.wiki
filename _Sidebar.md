@@ -1,1 +1,1 @@
-# test
+[Zephyr Help](https://github.com/UCF-Aether/Aether-Firmware/wiki/Zephyr-Help)
